@@ -1,7 +1,7 @@
 package httpserver
 
 import (
-	"github.com/fabianandressepulveda/initiative/internal/core/port"
+	"github.com/dokshor/initiative/internal/core/port"
 	"github.com/gin-gonic/gin"
 )
 
